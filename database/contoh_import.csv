@@ -1,0 +1,6 @@
+nama,username,peran,pembimbing,password
+Ustadz Ali,ustadz.ali,pengajar,,
+Ustadzah Maryam,ustadzah.maryam,pengajar,,
+Ahmad Fauzi,ahmad.fauzi,siswa,ustadz.ali,
+Siti Aisyah,siti.aisyah,siswa,ustadzah.maryam,
+Muhammad Rizky,m.rizky,siswa,ustadz.ali,rizky123
